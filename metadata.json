@@ -1,0 +1,6 @@
+{
+  "name": "Biblioteca",
+  "description": "Aplicativo Android para consulta, reserva, cancelamento, reagendamento e lembretes de salas de estudo da biblioteca.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
